@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Lockport facility overhead">
+  <defs>
+    <radialGradient id="g1-case-study-lockport" cx="45.9%" cy="38.4%" r="60%">
+      <stop offset="0%" stop-color="#5ee7df" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#1e2a3a" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-case-study-lockport" cx="75.0%" cy="86.6%" r="50%">
+      <stop offset="0%" stop-color="#5ee7df" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0a1628" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette-case-study-lockport" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060d18" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#0a1628" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="grain-case-study-lockport" x="0" y="0">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" seed="52"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#0a1628"/>
+  <rect width="100%" height="100%" fill="url(#g1-case-study-lockport)"/>
+  <rect width="100%" height="100%" fill="url(#g2-case-study-lockport)"/>
+  <path d="M0,690 L160,699 L320,717 L480,718 L640,670 L800,712 L960,682 L1120,695 L1280,670 L1440,679 L1600,667" stroke="#5ee7df" stroke-opacity="0.22" stroke-width="1.4" fill="none"/>
+  <path d="M0,690 L160,699 L320,717 L480,718 L640,670 L800,712 L960,682 L1120,695 L1280,670 L1440,679 L1600,667 L1600,1000 L0,1000 Z" fill="#5ee7df" fill-opacity="0.04"/>
+  <circle cx="546" cy="565" r="2.4" fill="#5ee7df" opacity="0.58"/><circle cx="1074" cy="729" r="1.9" fill="#5ee7df" opacity="0.33"/><circle cx="1453" cy="97" r="0.7" fill="#5ee7df" opacity="0.30"/><circle cx="1080" cy="816" r="1.2" fill="#5ee7df" opacity="0.31"/><circle cx="852" cy="786" r="1.4" fill="#5ee7df" opacity="0.52"/><circle cx="148" cy="826" r="0.7" fill="#5ee7df" opacity="0.64"/><circle cx="358" cy="867" r="0.6" fill="#5ee7df" opacity="0.61"/><circle cx="1375" cy="386" r="0.8" fill="#5ee7df" opacity="0.65"/><circle cx="970" cy="587" r="2.6" fill="#5ee7df" opacity="0.31"/><circle cx="1426" cy="860" r="1.8" fill="#5ee7df" opacity="0.32"/><circle cx="1454" cy="359" r="2.2" fill="#5ee7df" opacity="0.66"/><circle cx="1372" cy="831" r="1.3" fill="#5ee7df" opacity="0.36"/><circle cx="659" cy="298" r="2.4" fill="#5ee7df" opacity="0.28"/><circle cx="1233" cy="788" r="0.9" fill="#5ee7df" opacity="0.63"/><circle cx="58" cy="806" r="0.9" fill="#5ee7df" opacity="0.52"/><circle cx="844" cy="653" r="0.8" fill="#5ee7df" opacity="0.65"/><circle cx="1180" cy="196" r="1.5" fill="#5ee7df" opacity="0.57"/><circle cx="1102" cy="580" r="2.4" fill="#5ee7df" opacity="0.66"/>
+  <rect width="100%" height="100%" fill="url(#vignette-case-study-lockport)"/>
+  <rect width="100%" height="100%" filter="url(#grain-case-study-lockport)"/>
+</svg>

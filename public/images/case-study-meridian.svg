@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Meridian Mississippi treatment plant">
+  <defs>
+    <radialGradient id="g1-case-study-meridian" cx="28.1%" cy="27.7%" r="60%">
+      <stop offset="0%" stop-color="#5ee7df" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#1e2a3a" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-case-study-meridian" cx="88.5%" cy="63.8%" r="50%">
+      <stop offset="0%" stop-color="#5ee7df" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0a1628" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette-case-study-meridian" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060d18" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#0a1628" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="grain-case-study-meridian" x="0" y="0">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" seed="31"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#0a1628"/>
+  <rect width="100%" height="100%" fill="url(#g1-case-study-meridian)"/>
+  <rect width="100%" height="100%" fill="url(#g2-case-study-meridian)"/>
+  <path d="M0,540 L160,550 L320,540 L480,540 L640,574 L800,583 L960,544 L1120,540 L1280,577 L1440,560 L1600,540" stroke="#5ee7df" stroke-opacity="0.22" stroke-width="1.4" fill="none"/>
+  <path d="M0,540 L160,550 L320,540 L480,540 L640,574 L800,583 L960,544 L1120,540 L1280,577 L1440,560 L1600,540 L1600,1000 L0,1000 Z" fill="#5ee7df" fill-opacity="0.04"/>
+  <circle cx="945" cy="51" r="1.6" fill="#5ee7df" opacity="0.41"/><circle cx="1122" cy="615" r="2.6" fill="#5ee7df" opacity="0.51"/><circle cx="1189" cy="887" r="1.2" fill="#5ee7df" opacity="0.57"/><circle cx="399" cy="118" r="2.2" fill="#5ee7df" opacity="0.46"/><circle cx="681" cy="226" r="0.6" fill="#5ee7df" opacity="0.21"/><circle cx="1560" cy="562" r="1.3" fill="#5ee7df" opacity="0.66"/><circle cx="1117" cy="272" r="1.0" fill="#5ee7df" opacity="0.21"/><circle cx="45" cy="828" r="1.6" fill="#5ee7df" opacity="0.34"/><circle cx="1457" cy="951" r="1.0" fill="#5ee7df" opacity="0.44"/><circle cx="772" cy="288" r="1.8" fill="#5ee7df" opacity="0.29"/><circle cx="304" cy="864" r="1.5" fill="#5ee7df" opacity="0.47"/><circle cx="900" cy="149" r="2.7" fill="#5ee7df" opacity="0.42"/><circle cx="845" cy="727" r="1.1" fill="#5ee7df" opacity="0.69"/><circle cx="1023" cy="407" r="0.6" fill="#5ee7df" opacity="0.40"/><circle cx="1186" cy="718" r="0.4" fill="#5ee7df" opacity="0.36"/><circle cx="780" cy="797" r="0.6" fill="#5ee7df" opacity="0.51"/><circle cx="1270" cy="70" r="1.4" fill="#5ee7df" opacity="0.27"/><circle cx="757" cy="29" r="1.1" fill="#5ee7df" opacity="0.20"/>
+  <rect width="100%" height="100%" fill="url(#vignette-case-study-meridian)"/>
+  <rect width="100%" height="100%" filter="url(#grain-case-study-meridian)"/>
+</svg>
